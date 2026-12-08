@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Uni Share</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1e293b;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 24px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      color: #0066cc;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    h2 {
+      color: #0f172a;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+    ul {
+      margin-top: 8px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    .meta {
+      color: #526071;
+      font-size: 14px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Uni Share</h1>
+    <div class="meta">Version 1.0.0 • Developer: Adel Ali • Effective Date: 2026</div>
+
+    <h2>1. Overview</h2>
+    <p><strong>Uni Share</strong>, developed by Adel Ali, is built with strict privacy-by-design principles. The application operates entirely on your local area network (LAN / Wi-Fi Direct / Mobile Hotspot) and does not connect to any remote cloud servers, tracking tools, or analytics services.</p>
+
+    <h2>2. Data Collection and Transmission</h2>
+    <ul>
+      <li><strong>Zero External Data Collection:</strong> Uni Share does not collect, harvest, sell, or transmit your personal information, device identifiers, IP addresses, usage telemetry, or crash reports to the developer or any third party.</li>
+      <li><strong>Direct Peer-to-Peer Transfers:</strong> All files, folders, links, and text messages are transferred directly between your devices over your local network.</li>
+    </ul>
+
+    <h2>3. Local Storage on Your Device</h2>
+    <p>To provide a smooth user experience, Uni Share stores only operational configuration files locally inside your Windows user profile (<code>%APPDATA%\UniShare</code>):</p>
+    <ul>
+      <li><code>Settings.ini</code>: Stores your chosen device name, default save folder, port numbers, and notification preferences.</li>
+      <li><code>history.json</code>: Stores a local log of your recent transfers (item names, sizes, timestamps, and peer device names). You can clear this history at any time from the Transfer History window.</li>
+    </ul>
+
+    <h2>4. Security Measures</h2>
+    <ul>
+      <li><strong>Session PIN Protection:</strong> Optional 4-digit session PIN verification prevents unauthorized devices on the same network from initiating transfers.</li>
+      <li><strong>Cryptographic Session Tokens:</strong> The Mobile/Browser web portal uses randomly generated session tokens per session.</li>
+      <li><strong>Integrity Verification:</strong> Optional SHA-256 checksum verification ensures transferred files arrive intact without corruption.</li>
+    </ul>
+
+    <h2>5. Windows Permissions</h2>
+    <ul>
+      <li><strong>Private Network Access (<code>privateNetworkClientServer</code>):</strong> Used exclusively to discover nearby Uni Share devices and transfer data locally over your Wi-Fi or LAN connection.</li>
+      <li><strong>Local Socket & Network Interface Access (<code>internetClient</code>):</strong> Used solely for binding local HTTP/TCP sockets across Wi-Fi and mobile hotspot adapters—never for external cloud tracking or analytics.</li>
+    </ul>
+
+    <h2>6. Contact and Updates</h2>
+    <p>Any future updates to this Privacy Policy will be included directly within the application and on the official Microsoft Store listing page. For privacy-related inquiries, please use the support contact listed on the official Microsoft Store page.</p>
+  </main>
+</body>
+</html>
